@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Min(), Max(), Clamp() functions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="min-box">
+        Min this is set in min(500px, 90vw) and this box wil be 500px until the viewport is smaller than 500px and then it will be 90vw
+    </div>
+    <div class="max-box">
+        Max this is set in max(500px, 70vw) and this box will be 500px until the viewport is larger than 500px and then it will be 70vw
+    </div>
+    <div class="clamp-box">
+        Clamp this is set in clamp(200px, 50vw, 800px) and this box will be 200px until the viewport is smaller than 200px, then it will be 50vw until the viewport is larger than 800px, and then it will be 800px
+    </div>
+</body>
+</html>

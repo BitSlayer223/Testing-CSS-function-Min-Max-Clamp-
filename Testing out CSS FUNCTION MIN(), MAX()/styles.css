@@ -1,0 +1,16 @@
+.min-box{
+    background-color: rgb(255, 163, 163);
+    width: min(500px, 90vw);
+    height: 200px;
+}
+
+.max-box{
+    background-color: rgb(163, 214, 255);
+    width: max(500px, 70vw);
+    height: 200px; 
+}
+.clamp-box{
+    background-color: rgb(163, 255, 163);
+    width: clamp(300px, 50vw, 600px);
+    height: 200px; 
+}
